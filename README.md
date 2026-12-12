@@ -1,6 +1,6 @@
 # ![千里江山图 · 北宋王希孟 · 绢本设色](assets/readme/title.webp)
 
-**[在线展卷 ↗](https://alalnmoore.github.io/-/qianli-jiangshan/)**
+**[在线展卷 ↗](https://alalnmoore.github.io/qianli-jiangshan/)**
 
 开卷时，青绿主峰正在眼前。你可以沿手卷自右向左慢慢看，也可以从「画卷目录」直达十一景中的任意一处。遇到喜欢的山水，点「入画漫游」，就能从江面回望两岸。
 
